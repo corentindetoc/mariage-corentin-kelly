@@ -111,4 +111,649 @@
                 <a href="#galerie" class="px-3 py-2 rounded-full text-charcoal/90 hover:bg-sand transition">Album Photos</a>
                 <button id="open-admin-btn" class="p-2.5 rounded-full bg-sand/80 hover:bg-sage-light text-charcoal/80 hover:text-sage-dark transition flex items-center gap-1.5" title="Espace Mariés">
                     <i data-lucide="lock" class="w-4 h-4"></i>
-                    <span class="hidden md
+                    <span class="hidden md:inline text-xs font-semibold">Espace Mariés</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="accueil" class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 px-4 overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <p class="uppercase tracking-[0.25em] text-xs sm:text-sm text-sage-dark font-bold mb-4">
+                Nous nous disons Oui
+            </p>
+            <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-bold text-charcoal leading-tight mb-6">
+                Kelly <span class="text-gold italic font-normal">&amp;</span> Corentin
+            </h1>
+            <div class="flex items-center justify-center gap-4 mb-3">
+                <span class="h-px w-12 sm:w-20 bg-gold/60"></span>
+                <p class="font-serif text-2xl sm:text-3xl italic text-charcoal/90">
+                    Samedi 28 Août 2027
+                </p>
+                <span class="h-px w-12 sm:w-20 bg-gold/60"></span>
+            </div>
+            <p class="text-sm sm:text-base text-charcoal/70 mb-8">
+                Rendez-vous à 14h30 • Église Saint-Pierre du Rheu (35650 Le Rheu)
+            </p>
+
+            <!-- Compte à rebours dynamique jusqu'au 28 Août 2027 à 14h30 -->
+            <div id="countdown-container" class="inline-flex items-center justify-center gap-3 sm:gap-6 bg-white/90 border border-sand px-6 py-3.5 rounded-2xl shadow-sm mb-8">
+                <div class="text-center">
+                    <span id="cd-days" class="font-serif text-2xl sm:text-3xl font-bold text-sage-dark block leading-none">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-charcoal/60">Jours</span>
+                </div>
+                <span class="text-gold font-serif text-xl">:</span>
+                <div class="text-center">
+                    <span id="cd-hours" class="font-serif text-2xl sm:text-3xl font-bold text-charcoal block leading-none">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-charcoal/60">Heures</span>
+                </div>
+                <span class="text-gold font-serif text-xl">:</span>
+                <div class="text-center">
+                    <span id="cd-minutes" class="font-serif text-2xl sm:text-3xl font-bold text-charcoal block leading-none">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-charcoal/60">Min</span>
+                </div>
+                <span class="text-gold font-serif text-xl">:</span>
+                <div class="text-center">
+                    <span id="cd-seconds" class="font-serif text-2xl sm:text-3xl font-bold text-gold-dark block leading-none">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-charcoal/60">Sec</span>
+                </div>
+            </div>
+
+            <p class="text-charcoal/75 max-w-xl mx-auto text-base sm:text-lg leading-relaxed mb-10">
+                C'est avec une immense joie que nous vous convions à célébrer notre union au Rheu et autour de la Bretagne. Merci de nous confirmer votre présence ci-dessous et de partager vos plus beaux souvenirs photo !
+            </p>
+
+            <!-- Boutons d'action principaux -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#rsvp" class="w-full sm:w-auto px-8 py-4 rounded-full bg-sage text-white font-medium shadow-md hover:bg-sage-dark active:scale-[0.98] transition flex items-center justify-center gap-2">
+                    <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                    <span>Confirmer ma présence</span>
+                </a>
+                <a href="#galerie" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white border border-gold/50 text-charcoal font-medium shadow-sm hover:bg-sand/50 active:scale-[0.98] transition flex items-center justify-center gap-2">
+                    <i data-lucide="camera" class="w-5 h-5 text-gold-dark"></i>
+                    <span>Partager mes photos</span>
+                </a>
+                <button type="button" id="hero-copy-link-btn" class="w-full sm:w-auto px-6 py-4 rounded-full bg-sand/90 hover:bg-gold-light/60 text-charcoal font-medium border border-gold/40 transition flex items-center justify-center gap-2">
+                    <i data-lucide="link" class="w-5 h-5 text-sage-dark"></i>
+                    <span>Copier le lien</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- INFORMATIONS PRATIQUES / PROGRAMME -->
+    <section id="programme" class="py-16 px-4 bg-sand/50 border-y border-sand">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase tracking-[0.2em] text-gold-dark font-bold">Les temps forts</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-charcoal mt-1">Le Programme de la Journée</h2>
+            </div>
+
+            <div id="schedule-public-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-ivory p-8 rounded-3xl border border-sand shadow-sm text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="heart" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gold-dark tracking-wider uppercase mb-1">14h30</p>
+                    <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">Cérémonie</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed">
+                        Rendez-vous à l'Église Saint-Pierre du Rheu (35650 Le Rheu).
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-8 rounded-3xl border border-sand shadow-sm text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="wine" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gold-dark tracking-wider uppercase mb-1">17h00</p>
+                    <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">Vin d'Honneur</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed">
+                        Cocktails, gourmandises et moments conviviaux pour trinquer ensemble.
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-8 rounded-3xl border border-sand shadow-sm text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <p class="text-sm font-bold text-gold-dark tracking-wider uppercase mb-1">20h00</p>
+                    <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">Dîner &amp; Soirée Dansante</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed">
+                        Grande tablée et soirée festive jusqu'au bout de la nuit !
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION OÙ LOGER ? -->
+    <section id="logement" class="py-16 px-4 bg-ivory border-b border-sand">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase tracking-[0.2em] text-sage-dark font-bold">Hébergements</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-charcoal mt-1">Où loger ?</h2>
+                <p class="text-sm sm:text-base text-charcoal/70 mt-3 max-w-xl mx-auto">
+                    Quelques suggestions au Rheu et à proximité immédiate à l'ouest de Rennes pour passer la nuit sereinement.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-3xl border border-sand shadow-sm">
+                    <span class="inline-block text-xs font-bold text-sage-dark bg-sage-light/60 px-3 py-1 rounded-full mb-3">Au Rheu</span>
+                    <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">Hôtel Restaurant La Croix Verte</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed">
+                        À proximité immédiate du centre du Rheu et de l'église.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl border border-sand shadow-sm">
+                    <span class="inline-block text-xs font-bold text-sage-dark bg-sage-light/60 px-3 py-1 rounded-full mb-3">À 3 min du Rheu</span>
+                    <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">Brit Hotel Rennes Le Rheu</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed">
+                        Accès pratique, stationnement facile et petit-déjeuner sur place.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl border border-sand shadow-sm">
+                    <span class="inline-block text-xs font-bold text-sage-dark bg-sage-light/60 px-3 py-1 rounded-full mb-3">À 8 min (Saint-Gilles)</span>
+                    <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">Hôtel Restaurant Le Relais de Brocéliande</h3>
+                    <p class="text-sm text-charcoal/75 leading-relaxed">
+                        Cadre paisible à l'ouest de Rennes pour prolonger le week-end.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION RSVP -->
+    <section id="rsvp" class="py-20 px-4">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-xs uppercase tracking-[0.2em] text-sage-dark font-bold">Réponse souhaitée avant le 1er Avril 2027</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-charcoal mt-1">Confirmez votre présence</h2>
+                <p class="text-charcoal/70 mt-3 text-sm sm:text-base">
+                    Vous avez scanné notre faire-part ? Remplissez ce formulaire rapide pour nous indiquer si vous serez des nôtres.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-lg shadow-charcoal/5 border border-sand">
+                <form id="rsvp-form" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-bold text-charcoal mb-3">Serez-vous présent(e) à notre mariage ? *</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="attending" value="oui" class="peer sr-only" checked required>
+                                <div class="p-4 rounded-2xl border-2 border-sand peer-checked:border-sage peer-checked:bg-sage-light/40 transition flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-sage-light text-sage-dark flex items-center justify-center shrink-0">
+                                        <i data-lucide="check" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-sm text-charcoal">Oui, avec grand plaisir !</p>
+                                        <p class="text-xs text-charcoal/60">Je serai là pour fêter ça</p>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="cursor-pointer">
+                                <input type="radio" name="attending" value="non" class="peer sr-only" required>
+                                <div class="p-4 rounded-2xl border-2 border-sand peer-checked:border-gold peer-checked:bg-gold-light/30 transition flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-sand text-charcoal/70 flex items-center justify-center shrink-0">
+                                        <i data-lucide="x" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-sm text-charcoal">Non, malheureusement</p>
+                                        <p class="text-xs text-charcoal/60">Je penserai fort à vous</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="firstName" class="block text-sm font-bold text-charcoal mb-1.5">Prénom *</label>
+                            <input type="text" id="firstName" required placeholder="Ex: Thomas"
+                                class="w-full px-4 py-3.5 rounded-2xl bg-ivory border border-sand focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition">
+                        </div>
+                        <div>
+                            <label for="lastName" class="block text-sm font-bold text-charcoal mb-1.5">Nom *</label>
+                            <input type="text" id="lastName" required placeholder="Ex: Martin"
+                                class="w-full px-4 py-3.5 rounded-2xl bg-ivory border border-sand focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition">
+                        </div>
+                    </div>
+
+                    <div id="attending-details" class="space-y-5 transition-all">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="adults" class="block text-sm font-bold text-charcoal mb-1.5">Nombre d'adultes</label>
+                                <select id="adults" class="w-full px-4 py-3.5 rounded-2xl bg-ivory border border-sand focus:border-sage outline-none transition">
+                                    <option value="1">1 adulte</option>
+                                    <option value="2" selected>2 adultes</option>
+                                    <option value="3">3 adultes</option>
+                                    <option value="4">4 adultes</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="children" class="block text-sm font-bold text-charcoal mb-1.5">Nombre d'enfants</label>
+                                <select id="children" class="w-full px-4 py-3.5 rounded-2xl bg-ivory border border-sand focus:border-sage outline-none transition">
+                                    <option value="0" selected>Aucun enfant</option>
+                                    <option value="1">1 enfant</option>
+                                    <option value="2">2 enfants</option>
+                                    <option value="3">3 enfants</option>
+                                    <option value="4">4 enfants</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="dietary" class="block text-sm font-bold text-charcoal mb-1.5">Allergies ou régime alimentaire particulier</label>
+                            <input type="text" id="dietary" placeholder="Végétarien, sans gluten, allergie aux arachides..."
+                                class="w-full px-4 py-3.5 rounded-2xl bg-ivory border border-sand focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-bold text-charcoal mb-1.5">Un petit mot pour les mariés (facultatif)</label>
+                        <textarea id="message" rows="3" placeholder="Une chanson que vous voulez absolument entendre sur la piste ?"
+                            class="w-full px-4 py-3 rounded-2xl bg-ivory border border-sand focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition"></textarea>
+                    </div>
+
+                    <button type="submit" id="rsvp-submit-btn"
+                        class="w-full py-4 rounded-2xl bg-sage hover:bg-sage-dark text-white font-bold shadow-md transition active:scale-[0.99] flex items-center justify-center gap-2">
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                        <span>Envoyer ma réponse</span>
+                    </button>
+                </form>
+
+                <div id="rsvp-success-box" class="hidden text-center py-8 space-y-4">
+                    <div class="w-16 h-16 rounded-full bg-sage-light text-sage-dark flex items-center justify-center mx-auto">
+                        <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+                    </div>
+                    <h3 class="font-serif text-3xl font-bold text-charcoal">Merci pour votre réponse !</h3>
+                    <p id="rsvp-success-text" class="text-charcoal/75 max-w-md mx-auto text-sm sm:text-base"></p>
+                    <button type="button" id="rsvp-reset-btn" class="mt-4 px-6 py-2.5 rounded-full bg-sand hover:bg-gold-light/60 text-sm font-bold text-charcoal transition">
+                        Enregistrer une autre réponse
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION GALERIE PHOTOS PARTICIPATIVE -->
+    <section id="galerie" class="py-20 px-4 bg-sand/40 border-t border-sand">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs uppercase tracking-[0.2em] text-gold-dark font-bold">Souvenirs partagés</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-charcoal mt-1">L'Album Photo du Mariage</h2>
+                <p class="text-charcoal/75 mt-3 text-sm sm:text-base">
+                    Capturez les coulisses, les fous rires et la piste de danse ! Importez vos photos directement depuis votre téléphone pour créer notre album souvenir collectif.
+                </p>
+            </div>
+
+            <div class="max-w-xl mx-auto bg-white p-6 sm:p-8 rounded-3xl shadow-md border border-sand mb-14">
+                <div class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="photo-author" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1">Votre prénom</label>
+                            <input type="text" id="photo-author" placeholder="Ex: Léa"
+                                class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand focus:border-sage outline-none text-sm">
+                        </div>
+                        <div>
+                            <label for="photo-caption" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-1">Légende (facultatif)</label>
+                            <input type="text" id="photo-caption" placeholder="Ex: Trop beaux !"
+                                class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand focus:border-sage outline-none text-sm">
+                        </div>
+                    </div>
+
+                    <label for="photo-input" id="drop-zone"
+                        class="block cursor-pointer border-2 border-dashed border-sage/50 hover:border-sage bg-sage-light/20 hover:bg-sage-light/40 rounded-2xl p-6 text-center transition">
+                        <input type="file" id="photo-input" accept="image/*" multiple class="hidden">
+                        <div class="w-12 h-12 rounded-full bg-white text-sage-dark shadow-sm flex items-center justify-center mx-auto mb-3">
+                            <i data-lucide="image-plus" class="w-6 h-6"></i>
+                        </div>
+                        <p class="font-bold text-charcoal text-base">Ajouter des photos depuis mon téléphone</p>
+                        <p class="text-xs text-charcoal/60 mt-1">Appuyez ici pour ouvrir votre galerie ou l'appareil photo (plusieurs photos possibles)</p>
+                    </label>
+
+                    <div id="upload-progress-container" class="hidden space-y-2 pt-2">
+                        <div class="flex justify-between text-xs font-bold text-sage-dark">
+                            <span id="upload-status-text">Préparation et envoi des photos...</span>
+                            <span id="upload-percent">0%</span>
+                        </div>
+                        <div class="w-full bg-sand rounded-full h-2.5 overflow-hidden">
+                            <div id="upload-progress-bar" class="bg-sage h-2.5 rounded-full transition-all duration-300" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between mb-6 px-1">
+                <h3 class="font-serif text-2xl sm:text-3xl text-charcoal">
+                    Photos des invités <span id="photo-count-badge" class="text-base font-bold text-charcoal/60 ml-1">(0)</span>
+                </h3>
+                <span class="text-xs text-charcoal/60 flex items-center gap-1">
+                    <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Mise à jour en direct
+                </span>
+            </div>
+
+            <div id="photo-gallery-grid" class="masonry-grid"></div>
+
+            <div id="gallery-empty-state" class="text-center py-14 bg-white/60 rounded-3xl border border-sand">
+                <div class="w-14 h-14 rounded-full bg-sand text-charcoal/50 flex items-center justify-center mx-auto mb-3">
+                    <i data-lucide="camera-off" class="w-7 h-7"></i>
+                </div>
+                <p class="font-serif text-2xl text-charcoal">Aucune photo pour le moment</p>
+                <p class="text-sm text-charcoal/65 mt-1">Soyez le premier à immortaliser ce moment en ajoutant un cliché ci-dessus !</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-charcoal text-ivory/80 py-12 px-4 text-center">
+        <p class="font-serif text-3xl text-white mb-2">Kelly <span class="text-gold italic">&amp;</span> Corentin</p>
+        <p class="text-xs tracking-widest uppercase text-ivory/50 mb-6">28 Août 2027 à 14h30 • Église Saint-Pierre du Rheu (35650)</p>
+        <p class="text-xs text-ivory/40">Fait avec amour pour célébrer notre union entourés de nos proches.</p>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/90 hidden flex-col items-center justify-center p-4">
+        <div class="w-full max-w-4xl flex justify-between items-center text-white mb-3">
+            <div>
+                <p id="lightbox-author" class="font-bold text-sm"></p>
+                <p id="lightbox-caption" class="text-xs text-white/70"></p>
+            </div>
+            <div class="flex items-center gap-3">
+                <a id="lightbox-download" href="#" download="souvenir-mariage.jpg" class="p-2.5 rounded-full bg-white/15 hover:bg-white/25 text-white transition" title="Télécharger la photo">
+                    <i data-lucide="download" class="w-5 h-5"></i>
+                </a>
+                <button id="lightbox-close" class="p-2.5 rounded-full bg-white/15 hover:bg-white/25 text-white transition" title="Fermer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+        <img id="lightbox-img" src="" alt="Souvenir mariage" class="max-h-[80vh] max-w-full rounded-xl object-contain shadow-2xl">
+    </div>
+
+    <!-- MODAL ESPACE MARIÉS -->
+    <div id="admin-modal" class="fixed inset-0 z-50 bg-charcoal/70 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-ivory w-full max-w-4xl rounded-3xl shadow-2xl border border-sand overflow-hidden my-8">
+            <div class="bg-white px-6 py-4 border-b border-sand flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-sage-light text-sage-dark flex items-center justify-center">
+                        <i data-lucide="crown" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-2xl font-bold text-charcoal leading-none">Espace Mariés</h3>
+                        <p class="text-xs text-charcoal/60">Gestion des invités &amp; Flash Code</p>
+                    </div>
+                </div>
+                <button id="close-admin-btn" class="p-2 rounded-full hover:bg-sand text-charcoal/70 transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div id="admin-pin-screen" class="p-8 sm:p-12 text-center max-w-md mx-auto">
+                <div class="w-14 h-14 rounded-2xl bg-gold-light/50 text-gold-dark flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="key-round" class="w-7 h-7"></i>
+                </div>
+                <h4 class="font-serif text-3xl text-charcoal mb-2">Accès réservé aux mariés</h4>
+                <p class="text-sm text-charcoal/70 mb-6">Entrez le code secret pour consulter les réponses RSVP et récupérer votre QR Code (Code : <strong>2027</strong>).</p>
+                <form id="pin-form" class="space-y-4">
+                    <input type="password" id="pin-input" maxlength="6" placeholder="••••" inputmode="numeric"
+                        class="w-48 mx-auto block text-center text-2xl tracking-[0.5em] font-bold py-3 px-4 rounded-2xl bg-white border border-sand focus:border-sage outline-none">
+                    <p id="pin-error" class="text-xs text-red-600 hidden">Code incorrect. Indice : l'année du mariage (2027).</p>
+                    <button type="submit" class="w-full py-3.5 rounded-2xl bg-sage hover:bg-sage-dark text-white font-bold transition">
+                        Déverrouiller
+                    </button>
+                </form>
+            </div>
+
+            <div id="admin-dashboard" class="hidden p-6 sm:p-8 space-y-6 max-h-[80vh] overflow-y-auto">
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
+                    <div class="bg-white p-4 rounded-2xl border border-sand">
+                        <p class="text-xs text-charcoal/60 uppercase font-bold">Présents (Total)</p>
+                        <p id="stat-total-guests" class="font-serif text-3xl font-bold text-sage-dark mt-1">0</p>
+                        <p id="stat-breakdown" class="text-xs text-charcoal/60 mt-0.5">0 adultes, 0 enfants</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-sand">
+                        <p class="text-xs text-charcoal/60 uppercase font-bold">Réponses "Oui"</p>
+                        <p id="stat-yes-count" class="font-serif text-3xl font-bold text-charcoal mt-1">0</p>
+                        <p class="text-xs text-charcoal/60 mt-0.5">foyers confirmés</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-sand col-span-2 sm:col-span-1">
+                        <p class="text-xs text-charcoal/60 uppercase font-bold">Réponses "Non"</p>
+                        <p id="stat-no-count" class="font-serif text-3xl font-bold text-gold-dark mt-1">0</p>
+                        <p class="text-xs text-charcoal/60 mt-0.5">absents notés</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-sand">
+                    <h4 class="font-bold text-charcoal mb-3">Réponses reçues</h4>
+                    <div id="admin-rsvp-list" class="space-y-2 text-xs"></div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-sand flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="flex-1 w-full">
+                        <h4 class="font-bold text-charcoal mb-2">QR Code pour les faire-part</h4>
+                        <input type="url" id="qr-url-input" placeholder="https://..." class="w-full px-3 py-2 border border-sand rounded-xl text-xs mb-2">
+                        <button type="button" id="generate-qr-btn" class="bg-sage text-white text-xs font-bold px-4 py-2 rounded-full">Générer le QR Code</button>
+                    </div>
+                    <div id="qrcode-box" class="p-3 bg-ivory border border-sand rounded-xl"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+
+        // Compte à rebours : Samedi 28 Août 2027 à 14h30
+        const weddingTargetDate = new Date("2027-08-28T14:30:00").getTime();
+
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = weddingTargetDate - now;
+            const container = document.getElementById("countdown-container");
+
+            if (!container) return;
+
+            if (diff <= 0) {
+                container.innerHTML = "<span class='font-serif text-xl font-bold text-sage-dark'>C'est le grand jour — 28 Août 2027 !</span>";
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+            document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+            document.getElementById("cd-minutes").textContent = String(minutes).padStart(2, "0");
+            document.getElementById("cd-seconds").textContent = String(seconds).padStart(2, "0");
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        function showToast(msg) {
+            const box = document.getElementById("toast-container");
+            const el = document.createElement("div");
+            el.className = "bg-charcoal text-white text-xs sm:text-sm px-4 py-3 rounded-2xl shadow-lg pointer-events-auto";
+            el.textContent = msg;
+            box.appendChild(el);
+            setTimeout(() => el.remove(), 3500);
+        }
+
+        document.getElementById("hero-copy-link-btn").addEventListener("click", () => {
+            navigator.clipboard?.writeText(window.location.href).catch(() => {});
+            showToast("Lien copié !");
+        });
+
+        let rsvpEntries = JSON.parse(localStorage.getItem("kc_rsvps")) || [];
+        let galleryPhotos = JSON.parse(localStorage.getItem("kc_photos")) || [];
+
+        document.getElementById("rsvp-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const attending = document.querySelector('input[name="attending"]:checked').value;
+            const entry = {
+                firstName: document.getElementById("firstName").value.trim(),
+                lastName: document.getElementById("lastName").value.trim(),
+                attending,
+                adults: attending === "oui" ? parseInt(document.getElementById("adults").value, 10) : 0,
+                children: attending === "oui" ? parseInt(document.getElementById("children").value, 10) : 0,
+                dietary: document.getElementById("dietary").value.trim(),
+                message: document.getElementById("message").value.trim()
+            };
+            rsvpEntries.push(entry);
+            localStorage.setItem("kc_rsvps", JSON.stringify(rsvpEntries));
+
+            document.getElementById("rsvp-form").classList.add("hidden");
+            document.getElementById("rsvp-success-text").textContent =
+                `Merci ${entry.firstName} ! Votre réponse a bien été enregistrée pour le mariage de Kelly & Corentin.`;
+            document.getElementById("rsvp-success-box").classList.remove("hidden");
+        });
+
+        document.getElementById("rsvp-reset-btn").addEventListener("click", () => {
+            document.getElementById("rsvp-form").reset();
+            document.getElementById("rsvp-success-box").classList.add("hidden");
+            document.getElementById("rsvp-form").classList.remove("hidden");
+        });
+
+        function renderGallery() {
+            const grid = document.getElementById("photo-gallery-grid");
+            const empty = document.getElementById("gallery-empty-state");
+            const badge = document.getElementById("photo-count-badge");
+            badge.textContent = `(${galleryPhotos.length})`;
+
+            if (!galleryPhotos.length) {
+                grid.innerHTML = "";
+                empty.classList.remove("hidden");
+                return;
+            }
+            empty.classList.add("hidden");
+            grid.innerHTML = galleryPhotos.map((p, idx) => `
+                <div class="masonry-item bg-white rounded-2xl overflow-hidden border border-sand shadow-sm cursor-pointer" onclick="openLightbox(${idx})">
+                    <img src="${p.src}" alt="Photo de ${p.author || 'invité'}" class="w-full h-auto object-cover">
+                    <div class="p-3 text-xs">
+                        <p class="font-bold text-charcoal">${p.author || "Invité"}</p>
+                        ${p.caption ? `<p class="text-charcoal/70 mt-0.5">${p.caption}</p>` : ""}
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        document.getElementById("photo-input").addEventListener("change", function (e) {
+            const files = Array.from(e.target.files || []);
+            const author = document.getElementById("photo-author").value.trim();
+            const caption = document.getElementById("photo-caption").value.trim();
+            if (!files.length) return;
+
+            const progWrap = document.getElementById("upload-progress-container");
+            const progBar = document.getElementById("upload-progress-bar");
+            const progPct = document.getElementById("upload-percent");
+            progWrap.classList.remove("hidden");
+
+            let done = 0;
+            files.forEach((file) => {
+                const reader = new FileReader();
+                reader.onload = (ev) => {
+                    galleryPhotos.unshift({ src: ev.target.result, author, caption });
+                    try {
+                        localStorage.setItem("kc_photos", JSON.stringify(galleryPhotos.slice(0, 20)));
+                    } catch (_) {}
+                    done += 1;
+                    const pct = Math.round((done / files.length) * 100);
+                    progBar.style.width = `${pct}%`;
+                    progPct.textContent = `${pct}%`;
+                    renderGallery();
+                    if (done === files.length) {
+                        setTimeout(() => progWrap.classList.add("hidden"), 800);
+                    }
+                };
+                reader.readAsDataURL(file);
+            });
+        });
+
+        function openLightbox(idx) {
+            const item = galleryPhotos[idx];
+            if (!item) return;
+            document.getElementById("lightbox-img").src = item.src;
+            document.getElementById("lightbox-author").textContent = item.author || "Invité";
+            document.getElementById("lightbox-caption").textContent = item.caption || "";
+            document.getElementById("lightbox-download").href = item.src;
+            const modal = document.getElementById("lightbox-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        document.getElementById("lightbox-close").addEventListener("click", () => {
+            const modal = document.getElementById("lightbox-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        });
+
+        const adminModal = document.getElementById("admin-modal");
+        document.getElementById("open-admin-btn").addEventListener("click", () => {
+            adminModal.classList.remove("hidden");
+            adminModal.classList.add("flex");
+        });
+        document.getElementById("close-admin-btn").addEventListener("click", () => {
+            adminModal.classList.add("hidden");
+            adminModal.classList.remove("flex");
+        });
+
+        document.getElementById("pin-form").addEventListener("submit", (e) => {
+            e.preventDefault();
+            if (document.getElementById("pin-input").value === "2027") {
+                document.getElementById("pin-error").classList.add("hidden");
+                document.getElementById("admin-pin-screen").classList.add("hidden");
+                document.getElementById("admin-dashboard").classList.remove("hidden");
+                updateAdminStats();
+                buildQR();
+            } else {
+                document.getElementById("pin-error").classList.remove("hidden");
+            }
+        });
+
+        function updateAdminStats() {
+            const yesList = rsvpEntries.filter((r) => r.attending === "oui");
+            const noList = rsvpEntries.filter((r) => r.attending === "non");
+            const adults = yesList.reduce((acc, r) => acc + (r.adults || 0), 0);
+            const children = yesList.reduce((acc, r) => acc + (r.children || 0), 0);
+
+            document.getElementById("stat-total-guests").textContent = adults + children;
+            document.getElementById("stat-breakdown").textContent = `${adults} adultes, ${children} enfants`;
+            document.getElementById("stat-yes-count").textContent = yesList.length;
+            document.getElementById("stat-no-count").textContent = noList.length;
+
+            document.getElementById("admin-rsvp-list").innerHTML = rsvpEntries.length
+                ? rsvpEntries.map((r) => `
+                    <div class="p-3 rounded-xl bg-ivory border border-sand">
+                        <strong>${r.firstName} ${r.lastName}</strong> — ${r.attending === "oui" ? `Présent (${r.adults} ad., ${r.children} enf.)` : "Absent"}
+                        ${r.dietary ? `<br><span class="text-charcoal/70">Régime : ${r.dietary}</span>` : ""}
+                        ${r.message ? `<br><span class="text-charcoal/70">Mot : ${r.message}</span>` : ""}
+                    </div>
+                `).join("")
+                : '<p class="text-charcoal/50 italic">Aucune réponse pour le moment.</p>';
+        }
+
+        function buildQR() {
+            const box = document.getElementById("qrcode-box");
+            const input = document.getElementById("qr-url-input");
+            const url = (input.value || window.location.href).trim();
+            input.value = url;
+            box.innerHTML = "";
+            if (window.QRCode) {
+                new QRCode(box, { text: url, width: 112, height: 112 });
+            }
+        }
+
+        document.getElementById("generate-qr-btn").addEventListener("click", buildQR);
+        renderGallery();
+    </script>
+</body>
+</html>
